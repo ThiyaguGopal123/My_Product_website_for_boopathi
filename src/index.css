@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* font-family: system-ui, Avenir, Helvetica, Arial, sans-serif; */
+  --primary-color: #00a2e3;
+  --primary-color-hover: #048dc4;
+  --secondary-color: #344955;
+  --secondary-color-hover: #3f555f;
+}
+
+
+
+
+/* Custom Scrollbar for WebKit (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #cbd5e1;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f3f4f6;
+}
+
+.no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+
+
+
+
+.card-container {
+  @apply ml-16 shadow-2xl rounded-xl text-[#6b7280] bg-white dark:bg-[#364153] dark:text-white 
+}
+.box-container {
+  /* @apply md:max-h-screen lg:max-h-screen bg-gray-50 p-2 border-2 border-blue-400 overflow-auto; */
+  @apply h-screen mt-12 p-4 overflow-y-auto bg-gray-50 dark:bg-gray-800
+}
+
+
